@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agv-fleet-scheduler"
+version = "1.0.0"
+description = "Multi-AGV task scheduling and autonomous navigation system for smart warehousing"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+charts = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

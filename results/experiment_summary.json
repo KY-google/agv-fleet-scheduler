@@ -1,0 +1,599 @@
+{
+  "experiment": {
+    "config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "n_tasks": 20,
+      "n_agvs": 3
+    },
+    "summary": {
+      "greedy": {
+        "makespan_s": {
+          "mean": 1047,
+          "std": 33.56
+        },
+        "avg_flow_time_s": {
+          "mean": 450.02,
+          "std": 19.64
+        },
+        "avg_wait_for_dispatch_s": {
+          "mean": 314.08,
+          "std": 15.42
+        },
+        "total_distance_m": {
+          "mean": 1330.6,
+          "std": 42.18
+        },
+        "traffic_wait_s": {
+          "mean": 49,
+          "std": 19.63
+        },
+        "deadlocks_resolved": {
+          "mean": 4.2,
+          "std": 1.6
+        },
+        "collisions": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "charging_events": {
+          "mean": 3,
+          "std": 0.0
+        },
+        "fleet_utilisation": {
+          "mean": 0.9,
+          "std": 0.01
+        },
+        "completion_rate": 1.0
+      },
+      "hungarian": {
+        "makespan_s": {
+          "mean": 1016.9,
+          "std": 24.2
+        },
+        "avg_flow_time_s": {
+          "mean": 426.74,
+          "std": 13.88
+        },
+        "avg_wait_for_dispatch_s": {
+          "mean": 296.12,
+          "std": 11.63
+        },
+        "total_distance_m": {
+          "mean": 1274.65,
+          "std": 27.21
+        },
+        "traffic_wait_s": {
+          "mean": 44.1,
+          "std": 20.03
+        },
+        "deadlocks_resolved": {
+          "mean": 3.6,
+          "std": 1.91
+        },
+        "collisions": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "charging_events": {
+          "mean": 3,
+          "std": 0.0
+        },
+        "fleet_utilisation": {
+          "mean": 0.89,
+          "std": 0.01
+        },
+        "completion_rate": 1.0
+      }
+    },
+    "improvement_pct_hungarian_vs_greedy": {
+      "makespan_s": 2.87,
+      "avg_flow_time_s": 5.17,
+      "total_distance_m": 4.2
+    },
+    "runs": [
+      {
+        "strategy": "greedy",
+        "seed": 1,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1035,
+        "avg_flow_time_s": 439.1,
+        "avg_wait_for_dispatch_s": 303.2,
+        "total_distance_m": 1318.0,
+        "traffic_wait_s": 57,
+        "deadlocks_resolved": 5,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.9024,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 1,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1010,
+        "avg_flow_time_s": 418.1,
+        "avg_wait_for_dispatch_s": 290.1,
+        "total_distance_m": 1264.0,
+        "traffic_wait_s": 43,
+        "deadlocks_resolved": 2,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8855,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 2,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1018,
+        "avg_flow_time_s": 436.8,
+        "avg_wait_for_dispatch_s": 306.2,
+        "total_distance_m": 1293.0,
+        "traffic_wait_s": 33,
+        "deadlocks_resolved": 3,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8939,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 2,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 987,
+        "avg_flow_time_s": 410.2,
+        "avg_wait_for_dispatch_s": 281.6,
+        "total_distance_m": 1257.0,
+        "traffic_wait_s": 13,
+        "deadlocks_resolved": 1,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8916,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 3,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1024,
+        "avg_flow_time_s": 436.2,
+        "avg_wait_for_dispatch_s": 301.8,
+        "total_distance_m": 1316.0,
+        "traffic_wait_s": 35,
+        "deadlocks_resolved": 3,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.9043,
+        "tasks_per_agv": [
+          7,
+          6,
+          7
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 3,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1041,
+        "avg_flow_time_s": 415.4,
+        "avg_wait_for_dispatch_s": 285.1,
+        "total_distance_m": 1261.0,
+        "traffic_wait_s": 58,
+        "deadlocks_resolved": 5,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.861,
+        "tasks_per_agv": [
+          7,
+          6,
+          7
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 4,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1005,
+        "avg_flow_time_s": 419.6,
+        "avg_wait_for_dispatch_s": 290.3,
+        "total_distance_m": 1252.0,
+        "traffic_wait_s": 75,
+        "deadlocks_resolved": 6,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8915,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 4,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 977,
+        "avg_flow_time_s": 409.1,
+        "avg_wait_for_dispatch_s": 282.5,
+        "total_distance_m": 1229.5,
+        "traffic_wait_s": 57,
+        "deadlocks_resolved": 5,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8956,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 5,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1039,
+        "avg_flow_time_s": 444.8,
+        "avg_wait_for_dispatch_s": 310.6,
+        "total_distance_m": 1334.0,
+        "traffic_wait_s": 25,
+        "deadlocks_resolved": 2,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8999,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 5,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 996,
+        "avg_flow_time_s": 422.8,
+        "avg_wait_for_dispatch_s": 294.2,
+        "total_distance_m": 1259.5,
+        "traffic_wait_s": 15,
+        "deadlocks_resolved": 1,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8859,
+        "tasks_per_agv": [
+          7,
+          6,
+          7
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 6,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1089,
+        "avg_flow_time_s": 471.0,
+        "avg_wait_for_dispatch_s": 331.1,
+        "total_distance_m": 1377.0,
+        "traffic_wait_s": 34,
+        "deadlocks_resolved": 3,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8874,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 6,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1047,
+        "avg_flow_time_s": 453.9,
+        "avg_wait_for_dispatch_s": 319.2,
+        "total_distance_m": 1328.0,
+        "traffic_wait_s": 26,
+        "deadlocks_resolved": 2,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8895,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 7,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1010,
+        "avg_flow_time_s": 437.4,
+        "avg_wait_for_dispatch_s": 304.4,
+        "total_distance_m": 1299.0,
+        "traffic_wait_s": 45,
+        "deadlocks_resolved": 4,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.9086,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 7,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1018,
+        "avg_flow_time_s": 425.9,
+        "avg_wait_for_dispatch_s": 296.0,
+        "total_distance_m": 1260.0,
+        "traffic_wait_s": 81,
+        "deadlocks_resolved": 7,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8867,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 8,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1093,
+        "avg_flow_time_s": 485.5,
+        "avg_wait_for_dispatch_s": 341.2,
+        "total_distance_m": 1398.0,
+        "traffic_wait_s": 85,
+        "deadlocks_resolved": 7,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.9113,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 8,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1011,
+        "avg_flow_time_s": 431.9,
+        "avg_wait_for_dispatch_s": 297.7,
+        "total_distance_m": 1289.0,
+        "traffic_wait_s": 56,
+        "deadlocks_resolved": 5,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.9044,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 9,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1097,
+        "avg_flow_time_s": 472.6,
+        "avg_wait_for_dispatch_s": 331.8,
+        "total_distance_m": 1374.5,
+        "traffic_wait_s": 67,
+        "deadlocks_resolved": 6,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8885,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 9,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1031,
+        "avg_flow_time_s": 438.9,
+        "avg_wait_for_dispatch_s": 305.8,
+        "total_distance_m": 1304.0,
+        "traffic_wait_s": 46,
+        "deadlocks_resolved": 4,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8936,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      },
+      {
+        "strategy": "greedy",
+        "seed": 10,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1060,
+        "avg_flow_time_s": 457.2,
+        "avg_wait_for_dispatch_s": 320.2,
+        "total_distance_m": 1344.5,
+        "traffic_wait_s": 34,
+        "deadlocks_resolved": 3,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8912,
+        "tasks_per_agv": [
+          7,
+          6,
+          7
+        ]
+      },
+      {
+        "strategy": "hungarian",
+        "seed": 10,
+        "tasks_total": 20,
+        "tasks_completed": 20,
+        "completion_rate": 1.0,
+        "makespan_s": 1051,
+        "avg_flow_time_s": 441.2,
+        "avg_wait_for_dispatch_s": 309.0,
+        "total_distance_m": 1294.5,
+        "traffic_wait_s": 46,
+        "deadlocks_resolved": 4,
+        "collisions": 0,
+        "charging_events": 3,
+        "fleet_utilisation": 0.8706,
+        "tasks_per_agv": [
+          7,
+          7,
+          6
+        ]
+      }
+    ]
+  },
+  "dispatch_sweep": [
+    {
+      "dispatch_interval_s": 1,
+      "strategy": "greedy",
+      "makespan_s": 1047,
+      "avg_flow_time_s": 450.0,
+      "total_distance_m": 1330.6
+    },
+    {
+      "dispatch_interval_s": 1,
+      "strategy": "hungarian",
+      "makespan_s": 1016.9,
+      "avg_flow_time_s": 426.7,
+      "total_distance_m": 1274.7
+    },
+    {
+      "dispatch_interval_s": 4,
+      "strategy": "greedy",
+      "makespan_s": 1059.6,
+      "avg_flow_time_s": 457.8,
+      "total_distance_m": 1344.1
+    },
+    {
+      "dispatch_interval_s": 4,
+      "strategy": "hungarian",
+      "makespan_s": 1031.5,
+      "avg_flow_time_s": 435.5,
+      "total_distance_m": 1287.5
+    },
+    {
+      "dispatch_interval_s": 8,
+      "strategy": "greedy",
+      "makespan_s": 1079.5,
+      "avg_flow_time_s": 466.8,
+      "total_distance_m": 1359.2
+    },
+    {
+      "dispatch_interval_s": 8,
+      "strategy": "hungarian",
+      "makespan_s": 1052.4,
+      "avg_flow_time_s": 443.7,
+      "total_distance_m": 1303.3
+    },
+    {
+      "dispatch_interval_s": 16,
+      "strategy": "greedy",
+      "makespan_s": 1101.9,
+      "avg_flow_time_s": 481.4,
+      "total_distance_m": 1356.0
+    },
+    {
+      "dispatch_interval_s": 16,
+      "strategy": "hungarian",
+      "makespan_s": 1078,
+      "avg_flow_time_s": 461.9,
+      "total_distance_m": 1313.8
+    },
+    {
+      "dispatch_interval_s": 24,
+      "strategy": "greedy",
+      "makespan_s": 1137.5,
+      "avg_flow_time_s": 504.8,
+      "total_distance_m": 1361.2
+    },
+    {
+      "dispatch_interval_s": 24,
+      "strategy": "hungarian",
+      "makespan_s": 1118.9,
+      "avg_flow_time_s": 484.5,
+      "total_distance_m": 1309.4
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" font-family="sans-serif">
+<rect width="900" height="340" fill="white"/>
+<text x="450" y="24" text-anchor="middle" font-size="15" font-weight="bold">Greedy vs Hungarian (10 seeds x 20 tasks)</text>
+<text x="150" y="52" text-anchor="middle" font-size="13">Makespan (s)</text>
+<rect x="45" y="107.0" width="70" height="178.0" fill="#8a94a6"/>
+<text x="80" y="101.0" text-anchor="middle" font-size="12">1047</text>
+<text x="80" y="303" text-anchor="middle" font-size="12">Greedy</text>
+<rect x="140" y="112.2" width="70" height="172.8" fill="#2563eb"/>
+<text x="175" y="106.2" text-anchor="middle" font-size="12">1017</text>
+<text x="175" y="303" text-anchor="middle" font-size="12">Hungarian</text>
+<line x1="25" y1="285" x2="285" y2="285" stroke="#ccc"/>
+<text x="450" y="52" text-anchor="middle" font-size="13">Avg flow time (s)</text>
+<rect x="345" y="107.0" width="70" height="178.0" fill="#8a94a6"/>
+<text x="380" y="101.0" text-anchor="middle" font-size="12">450</text>
+<text x="380" y="303" text-anchor="middle" font-size="12">Greedy</text>
+<rect x="440" y="116.2" width="70" height="168.8" fill="#2563eb"/>
+<text x="475" y="110.2" text-anchor="middle" font-size="12">427</text>
+<text x="475" y="303" text-anchor="middle" font-size="12">Hungarian</text>
+<line x1="325" y1="285" x2="585" y2="285" stroke="#ccc"/>
+<text x="750" y="52" text-anchor="middle" font-size="13">Total distance (m)</text>
+<rect x="645" y="107.0" width="70" height="178.0" fill="#8a94a6"/>
+<text x="680" y="101.0" text-anchor="middle" font-size="12">1331</text>
+<text x="680" y="303" text-anchor="middle" font-size="12">Greedy</text>
+<rect x="740" y="114.5" width="70" height="170.5" fill="#2563eb"/>
+<text x="775" y="108.5" text-anchor="middle" font-size="12">1275</text>
+<text x="775" y="303" text-anchor="middle" font-size="12">Hungarian</text>
+<line x1="625" y1="285" x2="885" y2="285" stroke="#ccc"/>
+</svg>
